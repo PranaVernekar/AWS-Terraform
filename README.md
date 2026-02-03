@@ -132,8 +132,6 @@ Executes the creation/update.
 ```
 terraform-ec2/
  ├── main.tf
- ├── variables.tf   (optional)
- ├── outputs.tf     (optional)
 ```
 
 ---
